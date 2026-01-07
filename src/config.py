@@ -4,7 +4,7 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     OPENAI_API_KEY: str | None = None
-    OPENAI_MODEL: str = "gpt-40-mini"
+    OPENAI_MODEL: str = "gpt-4o-mini"
     OPENAI_EMBED_MODEL: str = "text-embedding-3-large"
 
     CHUNK_SIZE: int = 1000
