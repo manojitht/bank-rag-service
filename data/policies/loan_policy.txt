@@ -1,0 +1,37 @@
+BANK CREDIT & ELIGIBILITY POLICY (Version 1.0)
+
+GENERAL REQUIREMENTS:
+1. Minimum credit score for any loan product: 650
+2. Employment stability: At least 2 years continuous employment or 3 years self-employed business history.
+3. Monthly installment obligation must not exceed 40% of monthly income.
+4. Applicants on probation are not eligible for unsecured personal loans.
+5. Self-employed applicants with fluctuating income require additional business documentation and manual review.
+6. Incomplete documentation results in REVIEW status.
+7. Credit score below 620 results in REJECT status.
+
+PRODUCT-SPECIFIC RULES:
+
+PERSONAL LOAN:
+- Minimum salary: LKR 75,000
+- Minimum credit score: 660
+- Must not be on probation
+- Employment type: Contract or Permanent
+
+HOME LOAN:
+- Minimum salary: LKR 100,000
+- Minimum credit score: 680
+- Employment history ≥ 1 years
+- Employment type: Contract or Permanent
+
+CREDIT CARD:
+- Minimum salary: LKR 60,000
+- Minimum credit score: 640
+
+VEHICLE LOAN:
+- Minimum salary: LKR 90,000
+- Minimum credit score: 670
+- Employment history ≥ 2 years
+- Employment type: Contract or Permanent
+- If delayed payments noted in credit history -> REVIEW
+
+
